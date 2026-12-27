@@ -1,4 +1,5 @@
-<img width="1920" height="2100" alt="preview_loja_1920x1080" src="https://github.com/user-attachments/assets/61c712e7-d5db-4fc0-82c8-6e6347491bed" />
+<img width="1920" height="2100" alt="apt_loja_1920x1080" src="https://github.com/user-attachments/assets/d6cb4862-d5cc-42ad-ac51-65883ec4eb74" />
+
 
 # Mananciais SP — mini app Zepp OS
 
