@@ -1,5 +1,6 @@
 <img width="1920" height="2100" alt="apt_loja_1920x1080" src="https://github.com/user-attachments/assets/d6cb4862-d5cc-42ad-ac51-65883ec4eb74" />
 <img width="1920" height="500" alt="mananciais-sp_tarja-garmin" src="https://github.com/user-attachments/assets/99370302-af4c-4c3b-8b50-ae74478ce216" />
+https://apps.garmin.com/pt-BR/apps/29d02c95-28b5-4e35-b0a7-b906db3cd047
 
 # Mananciais SP — mini app Zepp OS
 
